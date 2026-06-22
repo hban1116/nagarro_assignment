@@ -274,14 +274,6 @@ Reduce image transfer and storage costs.
 
 ---
 
-# Demonstration Video
-
-Video Link:
-
-C:\Users\harshitbansal\OneDrive - Nagarro\Recordings
-
----
-
 # Verification Commands
 
 ```bash
